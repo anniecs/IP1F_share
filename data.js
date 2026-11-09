@@ -34,7 +34,7 @@ window.IP1F_DATA = {
     },
     "2026-09-10": {
       "shared": "",
-      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-language-art\">Language Arts</span></div><ul><li>Review p. 27-32 and read out loud.</li><li>Vocabulary Quiz (p. 5, 7) tomorrow.</li></ul><div class=\"tag-header\" style=\"margin-top:4px;\"><span class=\"tag-pill pill-steam\">STEAM</span></div><ul><li>How Do Engineers Use Technology?</li></ul><div class=\"tag-header\"><span class=\"tag-pill pill-brother\">弟弟聯絡本</span></div><ul><li>複習「國語習作」第一課、第二課</li></ul>"
+      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-language-art\">Language Arts</span></div><ul><li>Review p. 27-32 and read out loud.</li></ul><div class=\"tag-header\" style=\"margin-top:4px;\"><span class=\"tag-pill pill-steam\">STEAM</span></div><ul><li>How Do Engineers Use Technology?</li></ul><div class=\"tag-header\"><span class=\"tag-pill pill-brother\">弟弟聯絡本</span></div><ul><li>複習「國語習作」第一課、第二課</li></ul>"
     },
     "2026-09-11": {
       "shared": "",
@@ -74,7 +74,7 @@ window.IP1F_DATA = {
     },
     "2026-09-23": {
       "shared": "",
-      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-language-art\">Language Arts</span></div><ul><li>Read p. 61-64 out loud.</li><li>Vocabulary quiz p. 35, 37 tomorrow.</li></ul><div class=\"tag-header\"><span class=\"tag-pill pill-speech\">晨間朗讀</span></div><p>英文第 1 次｜上台座號：13、14、15、16、32、33、34、35</p><div class=\"tag-header\"><span class=\"tag-pill pill-school\">健康</span></div><p>牙齒塗氟</p>"
+      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-language-art\">Language Arts</span></div><ul><li>Read p. 61-64 out loud.</li></ul><div class=\"tag-header\"><span class=\"tag-pill pill-speech\">晨間朗讀</span></div><p>英文第 1 次｜上台座號：13、14、15、16、32、33、34、35</p><div class=\"tag-header\"><span class=\"tag-pill pill-school\">健康</span></div><p>牙齒塗氟</p>"
     },
     "2026-09-24": {
       "shared": "",
@@ -102,7 +102,7 @@ window.IP1F_DATA = {
     },
     "2026-09-30": {
       "shared": "",
-      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-language-art\">Language Arts</span></div><ul><li>Review for unit 1 quiz tomorrow.</li></ul><div class=\"tag-header\"><span class=\"tag-pill pill-speech\">晨間朗讀</span></div><p>中文第 2 次｜上台座號：21、22、23、24、25、26、27</p>"
+      "grade1": "<div class=\"tag-header\"><span class=\"tag-pill pill-speech\">晨間朗讀</span></div><p>中文第 2 次｜上台座號：21、22、23、24、25、26、27</p>"
     },
     "2026-10-01": {
       "shared": "",
@@ -318,9 +318,376 @@ window.IP1F_DATA = {
       "tasks": [
         "Preview Unit 2"
       ]
+    },
+    {
+      "date": "2026-10-02",
+      "subject": "Language Arts",
+      "tasks": [
+        "Think about what living things need on p.70-71.",
+        "Sign Unit 1 quiz."
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "subject": "Language Arts",
+      "tasks": [
+        "Sing the song and review the words on p.72-73."
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review living and nonliving on p.74.",
+        "Read the sentences on p.75."
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read the phonics on p.76-77, and think of other words."
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "subject": "Language Arts",
+      "tasks": [
+        "Reread p. 78-91.",
+        "Prepare for vocabulary quiz 2.1 on 10/12."
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.92-93, and reading.",
+        "Reading homework."
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p. 94. Reread the reading on p.95-98.",
+        "Sign vocabulary quiz 2.1."
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.99, and think of other adjectives to share in class."
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "subject": "Language Arts",
+      "tasks": [
+        "Preview part 2"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study the vocabulary on p.100-101."
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read and study the vocabulary on p.102-103."
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review the phonics on p.104-105, and think of other words."
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "subject": "Language Arts",
+      "tasks": [
+        "Reread p.106-125."
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.126-127",
+        "Reading WS."
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.128.",
+        "Reread p.129-134, and review the words.",
+        "Sign vocabulary quiz 2.2."
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "subject": "Language Arts",
+      "tasks": [
+        "Think about a sentence with an adjective from p.135."
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review unit 1"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review unit 2"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review units 1-2."
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study for midterm test."
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.140-141, and preview vocabulary."
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read the sentences and practice the words on p.142-143.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study the vocabulary on p.144-145."
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review phonics on p.146-147 and read out loud."
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read the reading out loud on p.148-163."
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review the reading and p.164-165.",
+        "Reading Homework.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "subject": "Language Arts",
+      "tasks": [
+        "No Homework"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.166."
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "subject": "Language Arts",
+      "tasks": [
+        "Preview reading 2"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.167-169.",
+        "Sign Vocabulary quiz."
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review grammar p.170-171.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review vocabulary p.172-173."
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.174-175, and read the vocabulary sentences."
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.176-177 and repeat the phonics out loud."
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.178-199 and review p.173, 175."
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.200-201 and vocabulary p.173, 175.",
+        "Reading homework.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.202."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.203-205."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "Language Arts",
+      "tasks": [
+        "Sign vocabulary quiz."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.206-207."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review unit 3.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "Language Arts",
+      "tasks": [
+        "Preview unit 4 vocabulary."
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "subject": "期中複習",
+      "tasks": [
+        "依 Midterm Study Guide 複習：單字拼寫、自然發音、複數名詞、專有名詞大寫、形容詞、名詞分類、閱讀策略與理解。"
+      ]
     }
   ],
   "activities": [
+    {
+      "date": "2026-08-31",
+      "label": "LA 原始進度表",
+      "text": "Unit 1（8/31–10/1）｜<a href=\"assets/sources/2026-11/g1-unit1-homework-chart.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-10-02",
+      "label": "LA 原始進度表",
+      "text": "Unit 2（10/2–11/5）｜<a href=\"assets/sources/2026-11/g1-unit2-homework-chart.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-11-05",
+      "label": "LA 原始進度表",
+      "text": "Unit 3（11/5–12/8）｜<a href=\"assets/sources/2026-11/g1-unit3-homework-chart.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
     {
       "date": "2026-09-18",
       "label": "聯絡本通知",
@@ -388,6 +755,26 @@ window.IP1F_DATA = {
     [
       "2026-10-01",
       "LA Unit 1 Quiz"
+    ],
+    [
+      "2026-10-12",
+      "LA Vocabulary Quiz 2.1"
+    ],
+    [
+      "2026-10-22",
+      "LA Vocabulary Quiz 2.2"
+    ],
+    [
+      "2026-11-18",
+      "LA Vocabulary Quiz：P143、P145"
+    ],
+    [
+      "2026-12-01",
+      "LA Vocabulary Quiz"
+    ],
+    [
+      "2026-12-08",
+      "LA Unit 3 Quiz"
     ]
   ]
 };

@@ -3,6 +3,7 @@ const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-
 (async () => {
   const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  page.setDefaultTimeout(5000);
   const errors = [];
   const remote = { checks: [], todos: [] };
   page.on('pageerror', error => errors.push(error.message));
@@ -49,10 +50,30 @@ const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-
   })) if (!schedule.activities.some(item => item.date === date && item.text.includes(detail))) throw Error(`Date notice missing on ${date}: ${detail}`);
   if (!schedule.exams.some(([date, text]) => date === '2026-09-23' && text === '國語第四課')) throw Error('9/23 Chinese Lesson 4 exam missing');
   if (!(await page.locator('td[data-date="2026-09-18"]').innerText()).includes('下週三（9/23）考國語第四課')) throw Error('9/18 exam notice missing from calendar');
+  const unit3Checks = {
+    '2026-11-05': ['Review p.140-141, and preview vocabulary.'],
+    '2026-11-13': ['Review the reading and p.164-165.', 'Reading Homework.', 'Scholastic online.'],
+    '2026-11-27': ['Review p.200-201 and vocabulary p.173, 175.', 'Reading homework.', 'Scholastic online.'],
+    '2026-12-08': ['Preview unit 4 vocabulary.']
+  };
+  for (const [date, tasks] of Object.entries(unit3Checks)) {
+    const item = schedule.subjects.find(entry => entry.date === date && entry.subject === 'Language Arts');
+    for (const task of tasks) if (!item?.tasks.includes(task)) throw Error(`Grade 1 Unit 3 missing on ${date}: ${task}`);
+  }
+  const unit3Source = schedule.activities.find(item => item.date === '2026-11-05' && item.label === 'LA 原始進度表');
+  if (!unit3Source?.text.includes('g1-unit3-homework-chart.pdf')) throw Error('Grade 1 Unit 3 source PDF missing');
+  for (const [date, text] of [['2026-11-18', 'LA Vocabulary Quiz：P143、P145'], ['2026-12-01', 'LA Vocabulary Quiz'], ['2026-12-08', 'LA Unit 3 Quiz']]) {
+    if (!schedule.exams.some(([examDate, examText]) => examDate === date && examText === text)) throw Error(`Grade 1 Unit 3 exam missing on ${date}`);
+  }
   await page.evaluate(() => localStorage.setItem('ip-calendar:v2:device-state', 'personal-version-marker'));
+  await page.locator('#todo-date').fill('2026-09-18');
   await page.locator('#todo-text').fill('分享版測試待辦');
+  const saveResponse = page.waitForResponse(response => response.request().method() === 'POST' && response.url().includes('ip1f-calendar.vdodaco.chatgpt.site'));
   await page.locator('#add').click();
+  await saveResponse;
+  if (remote.todos.length !== 1 || remote.todos[0].text !== '分享版測試待辦') throw Error('Share todo request was not saved by mock backend');
   await page.reload();
+  await page.waitForFunction(() => document.body.innerText.includes('雲端紀錄已同步'));
   if (!(await page.locator('body').innerText()).includes('分享版測試待辦')) throw Error('Share todo did not persist');
   const storage = await page.evaluate(() => ({ personal: localStorage.getItem('ip-calendar:v2:device-state'), identity: localStorage.getItem('ip1f-share:v2:identity') }));
   if (storage.personal !== 'personal-version-marker' || !storage.identity) throw Error('Storage namespaces are not isolated');
@@ -61,4 +82,4 @@ const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-
   if (errors.length) throw Error(errors.join('\n'));
   console.log('PASS: IP1F-only data, private sections absent, 7-column layout, isolated persistence, mobile layout');
   await browser.close();
-})();
+})().catch(error => { console.error(error); process.exit(1); });

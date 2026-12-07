@@ -83,6 +83,18 @@ const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-
   for (const file of ['g1-unit4-homework-chart.pdf', 'g1-steam-homework-w11-20.pdf']) {
     if (!schedule.activities.some(item => item.text.includes(file))) throw Error(`Grade 1 source PDF missing: ${file}`);
   }
+  const dec4Contact = schedule.subjects.find(item => item.date === '2026-12-04' && item.subject === '聯絡本');
+  for (const task of ['複習「大黃本（四）」生字筆畫，注意筆畫順序','簽「大黃本」P39、P40','簽「國語②號本」第四課','依班級雲端進度表複習 LA']) {
+    if (!dec4Contact?.tasks.includes(task)) throw Error(`Grade 1 12/4 contact book missing: ${task}`);
+  }
+  for (const [date,label,text] of [
+    ['2026-12-07','學藝營','不需繳費'],
+    ['2026-12-07','英文讀書心得','最後收件'],
+    ['2026-12-21','閱讀存摺','中文 40 本、英文 40 本'],
+    ['2026-12-22','校內活動','英文拼字'],
+    ['2026-12-23','校內活動','聖誕節活動'],
+    ['2027-01-20','休業式','10:30 放學']
+  ]) if (!schedule.activities.some(item => item.date === date && item.label === label && item.text.includes(text))) throw Error(`Grade 1 term notice missing: ${date} ${text}`);
   await page.evaluate(() => localStorage.setItem('ip-calendar:v2:device-state', 'personal-version-marker'));
   await page.locator('#todo-date').fill('2026-09-18');
   await page.locator('#todo-text').fill('分享版測試待辦');

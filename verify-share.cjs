@@ -65,6 +65,24 @@ const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-
   for (const [date, text] of [['2026-11-18', 'LA Vocabulary Quiz：P143、P145'], ['2026-12-01', 'LA Vocabulary Quiz'], ['2026-12-08', 'LA Unit 3 Quiz']]) {
     if (!schedule.exams.some(([examDate, examText]) => examDate === date && examText === text)) throw Error(`Grade 1 Unit 3 exam missing on ${date}`);
   }
+  for (const [date, subject, task] of [
+    ['2026-12-09', 'Language Arts', 'Review p.212-213, talk about how animals change.'],
+    ['2026-12-18', 'Language Arts', 'Reading homework 4.1.'],
+    ['2027-01-11', 'Language Arts', 'Prepare for final test tomorrow.'],
+    ['2026-12-03', 'STEAM', 'HOA：Light Experiment'],
+    ['2027-01-14', 'STEAM', 'Plants Give Ideas']
+  ]) {
+    const item = schedule.subjects.find(entry => entry.date === date && entry.subject === subject);
+    if (!item?.tasks.includes(task)) throw Error(`Grade 1 Unit 4 ${subject} missing on ${date}: ${task}`);
+  }
+  for (const [date, text] of [
+    ['2026-12-17', 'LA Vocabulary Quiz 4.1：P215、P217'],
+    ['2026-12-30', 'LA Vocabulary Quiz 4.2：P257、P259'],
+    ['2027-01-12', 'LA Final Test']
+  ]) if (!schedule.exams.some(([examDate, examText]) => examDate === date && examText === text)) throw Error(`Grade 1 Unit 4 exam missing on ${date}`);
+  for (const file of ['g1-unit4-homework-chart.pdf', 'g1-steam-homework-w11-20.pdf']) {
+    if (!schedule.activities.some(item => item.text.includes(file))) throw Error(`Grade 1 source PDF missing: ${file}`);
+  }
   await page.evaluate(() => localStorage.setItem('ip-calendar:v2:device-state', 'personal-version-marker'));
   await page.locator('#todo-date').fill('2026-09-18');
   await page.locator('#todo-text').fill('分享版測試待辦');

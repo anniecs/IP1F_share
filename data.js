@@ -670,6 +670,284 @@ window.IP1F_DATA = {
       "tasks": [
         "依 Midterm Study Guide 複習：單字拼寫、自然發音、複數名詞、專有名詞大寫、形容詞、名詞分類、閱讀策略與理解。"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.212-213, talk about how animals change.",
+        "Sign Unit 3 quiz."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.214, read and retell the story.",
+        "Review p.215, use the science words and make sentences."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.216 and the sentences on p.217.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read and listen to the phonics on p.218-219."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.220-245.",
+        "Study for the spelling activity tomorrow."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.246-247.",
+        "Vocabulary quiz 4.1 tomorrow (p.215 and 217)."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review the meaning of the words in the text on p.248."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.249-253.",
+        "Sign 4.1 vocabulary quiz.",
+        "Scholastic online.",
+        "Reading homework 4.1."
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read and discuss p.254 question.",
+        "Read p.255 grammar rules."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.256 and p.257 on how insects grow."
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "subject": "Language Arts",
+      "tasks": [
+        "Use p.258 to explain how an animal changes or grows.",
+        "Vocabulary p.259, read out loud.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "subject": "Language Arts",
+      "tasks": [
+        "Listen and read p.260-261 phonics."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.262-273 science article.",
+        "Vocabulary quiz 4.2 tomorrow (p.257 and 259)."
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.274-275.",
+        "Reading homework 4.2."
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read the word clues on p.276.",
+        "Sign 4.2 vocabulary quiz.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.277-279 “poem” and reread the “science article.”"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study grammar on p.281."
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "subject": "Language Arts",
+      "tasks": [
+        "Practice telling the story you wrote in class."
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "subject": "Language Arts",
+      "tasks": [
+        "Prepare for oral project."
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study for the final test."
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "subject": "Language Arts",
+      "tasks": [
+        "Prepare for final test tomorrow."
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound｜How Can We Communicate with Sound?：Lesson Check"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound：Unit Review"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound：Unit Review"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 1｜How Does Light Help Us See?",
+        "Let There Be Light",
+        "See in the Dark",
+        "Take It Further",
+        "HOA：Light Experiment"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 2｜How Do Materials Block Light?",
+        "How Much Light?",
+        "Shadows",
+        "Lesson Check",
+        "HOA：Mini Projector"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 3｜How Does Light Travel?",
+        "Straight On",
+        "A New Direction",
+        "Communicate with Light"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "subject": "STEAM",
+      "tasks": [
+        "Project Making：Light Pattern Box",
+        "How Does Light Travel?：Lesson Check"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light：Unit Review"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "subject": "STEAM",
+      "tasks": [
+        "U4 Plant and Animal Structures Lesson 1",
+        "Engineer It — What Parts Help Plants Live?",
+        "Plant Parts",
+        "Shape Up",
+        "Looking to Nature"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "subject": "STEAM",
+      "tasks": [
+        "U4 Plant and Animal Structures Lesson 1",
+        "Plants Give Ideas",
+        "Lesson Check"
+      ]
     }
   ],
   "activities": [
@@ -737,6 +1015,16 @@ window.IP1F_DATA = {
       "date": "2026-11-16",
       "label": "田園教學",
       "text": "田園教學－竹子湖"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "LA 原始進度表",
+      "text": "Unit 4（12/9–1/12）｜<a href=\"assets/sources/2026-12/g1-unit4-homework-chart.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "STEAM 原始進度表",
+      "text": "第 11–20 週（11/12–1/14）｜<a href=\"assets/sources/2026-12/g1-steam-homework-w11-20.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
     }
   ],
   "exams": [
@@ -775,6 +1063,22 @@ window.IP1F_DATA = {
     [
       "2026-12-08",
       "LA Unit 3 Quiz"
+    ],
+    [
+      "2026-12-16",
+      "LA Spelling Activity"
+    ],
+    [
+      "2026-12-17",
+      "LA Vocabulary Quiz 4.1：P215、P217"
+    ],
+    [
+      "2026-12-30",
+      "LA Vocabulary Quiz 4.2：P257、P259"
+    ],
+    [
+      "2027-01-12",
+      "LA Final Test"
     ]
   ]
 };
